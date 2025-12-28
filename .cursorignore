@@ -1,0 +1,6 @@
+.venv/
+.vscode/
+.git/
+__pycache__/
+data/output.json
+data/db.sqlite3
